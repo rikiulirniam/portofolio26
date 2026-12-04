@@ -1,0 +1,58 @@
+[
+ {
+  "shape": "Warm Editorial Portrait",
+  "sections": [
+   "Hero",
+   "Work",
+   "About",
+   "Experience",
+   "GitHub",
+   "Contact",
+   "Footer"
+  ],
+  "imagery": "GitHub profile avatar and ATHENA project logo",
+  "prompt": "Redesign the existing vanilla portfolio with a distinctive warm editorial identity while preserving its content and interactions.",
+  "scope": "page",
+  "mode": "redesign",
+  "hero": "Name and short introduction beside GitHub avatar",
+  "theme": "custom",
+  "photos": [],
+  "entry": "Hire me in the header; email and WhatsApp at contact",
+  "waived": [],
+  "fingerprint": "Editorial portrait|Pati-to-Semarang caption|Project index|Olive accent|Warm paper|Fraunces",
+  "depth": "full",
+  "nav": "Quiet three-part masthead",
+  "axes": "light/roman-serif/warm-olive",
+  "footer": "Colophon",
+  "signature": "Pati to Semarang beneath the profile portrait",
+  "date": "2026-11-28"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Marquee Hero",
+  "theme": "Console",
+  "axes": "dark/grotesk-sans/chromatic-amber",
+  "hero": "Corridor",
+  "nav": "slab",
+  "footer": "mast",
+  "imagery": "none",
+  "photos": [],
+  "entry": "Hire me CTA in the header and email/WhatsApp contact panel",
+  "fingerprint": "Centred display|Single column|Hairline rule|Solid|None|None",
+  "sections": [
+   "Hero",
+   "Work",
+   "About",
+   "Experience",
+   "GitHub",
+   "Contact",
+   "Footer"
+  ],
+  "signature": "An index of six real operations projects",
+  "waived": [],
+  "prompt": "Redesign the existing portfolio with Hallmark so it feels designed, not AI-generated.",
+  "date": "2026-11-28"
+ }
+]
